@@ -17,7 +17,7 @@ Evaluación en 14 374 pedidos de prueba. PR-AUC es la métrica principal por el 
 **Explicabilidad y ética:** la app explica cada predicción con contribuciones TreeSHAP de LightGBM. El notebook revisa el desempeño por macrorregión de Brasil, donde la precisión de las alertas va de 0,50 a 0,62, e incluye pautas de uso responsable.
 
 ## Enlaces
-- 🎥 Video de sustentación: [pegar link de YouTube]
+- 🎥 Video de sustentación: https://youtu.be/fgAg0ig3viE
 - 💻 App en Streamlit: https://aca1-olist-grupo5.streamlit.app/
 - 📓 Repositorio: https://github.com/mardilaf/aca1-olist-grupo5
 ## Estructura
