@@ -309,7 +309,7 @@ with tab_info:
     st.markdown(f"""
 **CUN · Especialización en Inteligencia Artificial · ESP325 - Aprendizaje Automático - G1 (Docente: Dr. Hamilton Rivera Flor)**
 
-**Grupo 5** · **Integrantes:** [Nombre 1] · [Nombre 2] · [Nombre 3]
+**Grupo 5** · **Integrantes:** María Angélica Ardila Flórez · Steven Alonso Barrera Nieves · Manuela Giraldo Cano · Mario Alejandro Evia Escalante · Maryi Lissethe Rodríguez
 
 **Problema:** anticipar, al momento de la entrega, qué pedidos terminarán con una reseña de 1 o 2 estrellas, para
 que el área de CRM actúe antes de que el cliente califique.

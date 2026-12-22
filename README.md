@@ -2,7 +2,7 @@
 
 **CUN · Especialización en Inteligencia Artificial · ESP325 - Aprendizaje Automático - G1** (Docente: Dr. Hamilton Rivera Flor)
 
-**Grupo 5** · **Integrantes:** [Nombre 1] · [Nombre 2] · [Nombre 3]
+**Grupo 5** · **Integrantes:** María Angélica Ardila Flórez · Steven Alonso Barrera Nieves · Manuela Giraldo Cano · Mario Alejandro Evia Escalante · Maryi Lissethe Rodríguez
 
 ¿Qué clientes dejarán una reseña de 1 o 2 estrellas? Se integran las 9 tablas del *Brazilian E-Commerce Public Dataset by Olist* (95 824 pedidos entregados) y se comparan tres modelos: **Regresión Logística**, **LightGBM** y una **red neuronal MLP**. El resultado se despliega en una app interactiva de **Streamlit**.
 
