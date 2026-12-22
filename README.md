@@ -18,9 +18,8 @@ Evaluación en 14 374 pedidos de prueba. PR-AUC es la métrica principal por el 
 
 ## Enlaces
 - 🎥 Video de sustentación: [pegar link de YouTube]
-- 💻 App en Streamlit: [pegar link de Streamlit Cloud]
-- 📓 Repositorio: [pegar link de GitHub]
-
+- 💻 App en Streamlit: https://aca1-olist-grupo5.streamlit.app/
+- 📓 Repositorio: https://github.com/mardilaf/aca1-olist-grupo5
 ## Estructura
 ```
 ├── ACA1_Olist_Insatisfaccion.ipynb   # notebook: integración, EDA, 3 modelos, evaluación, explicabilidad y sesgo
